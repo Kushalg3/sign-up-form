@@ -46,6 +46,86 @@
 
       <!-- Main Content -->
       <div class="content">
+        <!-- Intro Text -->
+        <div class="intro-text">
+          <p>
+            This is not a real online service! You know you need something like
+            this in your life to help you realize your deepest dreams. Sign up
+            now to get started.
+          </p>
+          <p>You know you want to.</p>
+        </div>
+
+        <!-- Form Section -->
+        <div class="form-container">
+          <!-- Form Heading -->
+          <div class="form-heading">
+            <p>Let's do this!</p>
+          </div>
+
+          <!-- Sign-Up Form -->
+          <form action="#" method="post" id="sign-up-form" class="sign-up-form">
+            <!-- Name Fields -->
+            <div class="form-group">
+              <label for="first-name">First Name</label>
+              <input type="text" id="first-name" name="first-name" />
+            </div>
+            <div class="form-group">
+              <label for="last-name">Last Name</label>
+              <input type="text" id="last-name" name="last-name" />
+            </div>
+
+            <!-- Contact Fields -->
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" />
+            </div>
+            <div class="form-group">
+              <label for="phone-number">Phone Number</label>
+              <input type="tel" id="phone-number" name="phone-number" />
+            </div>
+
+            <!-- Password Fields (with complexity validation) -->
+            <div class="form-group">
+              <label for="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@$!%*?&]).{8,}"
+                title="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character (@$!%*?&)."
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="confirm-password">Confirm Password</label>
+              <input
+                type="password"
+                id="confirm-password"
+                name="confirm-password"
+                pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@$!%*?&]).{8,}"
+                title="Must contain at least 8 characters, including one uppercase letter, one lowercase letter, one number, and one special character (@$!%*?&)."
+                required
+              />
+            </div>
+          </form>
+        </div>
+
+        <!-- Form Actions & Log-In Link -->
+        <div class="form-actions">
+          <button
+            type="submit"
+            id="btn-create-account"
+            form="sign-up-form"
+            class="btn-create-account"
+          >
+            Create Account
+          </button>
+          <p class="log-in">
+            Already have an account?
+            <a href="#btn-create-account" class="btn-log-in">Log in</a>
+          </p>
+        </div>
       </div>
     </div>
   </body>

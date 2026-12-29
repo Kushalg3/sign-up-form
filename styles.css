@@ -95,3 +95,133 @@ body {
   text-decoration: underline;
   color: white;
 }
+
+/* ==========================================================================
+   Main Content
+   ========================================================================== */
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+  font-size: 1rem;
+}
+
+/* ==========================================================================
+   Form Container & Layout
+   ========================================================================== */
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 50px 50px;
+  box-shadow:
+    0px 3px 5px rgba(0, 0, 0, 0.3),
+    0px -3px 5px rgba(0, 0, 0, 0.3);
+}
+
+.form-heading,
+.sign-up-form {
+  width: 100%;
+  max-width: 800px;
+}
+
+.form-heading > p {
+  font-size: 1.5rem;
+}
+
+.sign-up-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 35px 90px;
+}
+
+.form-group {
+  flex-basis: calc(50% - (90px / 2));
+}
+
+/* ==========================================================================
+   Form Controls & Validation
+   ========================================================================== */
+
+label {
+  display: block;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+input {
+  border-color: #e5e7eb;
+  border-radius: 4px;
+  border-style: solid;
+  display: block;
+  width: 100%;
+}
+
+input:focus {
+  border-color: dodgerblue;
+  outline: 0;
+  box-shadow: 0px 0px 3px dodgerblue;
+}
+
+#password:user-invalid,
+#confirm-password:user-invalid {
+  border-color: red;
+  border-style: solid;
+}
+
+#password:user-valid,
+#confirm-password:user-valid {
+  border-color: green;
+  border-style: solid;
+}
+
+/* ==========================================================================
+   Form Actions & Links
+   ========================================================================== */
+
+.form-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn-create-account {
+  background-color: #596d48;
+  color: white;
+  border-radius: 10px;
+  padding: 12px;
+  border: none;
+  display: inline-block;
+  width: 240px;
+  cursor: pointer;
+}
+
+.btn-create-account:hover {
+  background-color: #48593a;
+}
+
+.btn-log-in {
+  text-decoration: none;
+  color: #596d48;
+  font-weight: bold;
+}
+
+.btn-log-in:hover {
+  color: #48593a;
+}
