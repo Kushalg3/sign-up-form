@@ -171,6 +171,7 @@ input {
   border-style: solid;
   display: block;
   width: 100%;
+  padding: 5px;
 }
 
 input:focus {
