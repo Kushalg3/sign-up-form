@@ -42,3 +42,56 @@ body {
   height: 100vh;
   align-items: center;
 }
+
+/* ==========================================================================
+   Sidebar
+   ========================================================================== */
+
+.sidebar {
+  flex: 0 0 35%;
+  max-width: 350px;
+  height: 100%;
+  background-image: url("./assets/images/halie-west-25xggax4bSA-unsplash.jpg");
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  container-type: inline-size;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 30px 0px;
+  margin: auto 0;
+}
+
+.sidebar-logo > img {
+  width: 30%;
+}
+
+.odin-text {
+  color: white;
+  font-family: "Norse";
+  font-size: 30cqw;
+  text-transform: uppercase;
+}
+
+.photo-credit {
+  margin-top: auto;
+  padding-bottom: 12px;
+  color: white;
+}
+
+.photo-credit p {
+  margin: 0;
+}
+
+.photo-credit a {
+  text-decoration: underline;
+  color: white;
+}
